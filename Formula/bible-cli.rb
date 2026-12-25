@@ -1,8 +1,8 @@
 class BibleCli < Formula
   desc "Fast, playful Bible CLI built in Rust"
   homepage "https://github.com/migkapa/bible-cli"
-  url "https://github.com/migkapa/bible-cli/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "9e3ba8405d78261007958f024b43cbb2f6717cc8f246652abc9957d1df5a219f"
+  url "https://github.com/migkapa/bible-cli/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "81f58993158bc808740e1888b54bdfb268f110afce2676b1af1db91b964d6d7e"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
